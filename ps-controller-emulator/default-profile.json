@@ -1,0 +1,38 @@
+{
+  "profile_name": "MouseKeyboard_to_PS_Default",
+  "output_device": "DualShock4",
+  "polling_rate_hz": 250,
+  "mappings": {
+    "left_stick": {
+      "type": "keyboard_to_axis",
+      "positive_x": "D",
+      "negative_x": "A",
+      "positive_y": "W",
+      "negative_y": "S"
+    },
+    "right_stick": {
+      "type": "mouse_to_axis",
+      "sensitivity": 0.8,
+      "invert_y": false,
+      "smoothing": 0.12
+    },
+    "buttons": {
+      "X": { "type": "key", "key": "Space" },
+      "CIRCLE": { "type": "key", "key": "E" },
+      "SQUARE": { "type": "key", "key": "Q" },
+      "TRIANGLE": { "type": "key", "key": "R" },
+      "L1": { "type": "mouse", "button": "1" },
+      "R1": { "type": "mouse", "button": "2" },
+      "L2": { "type": "key", "key": "LeftShift" },
+      "R2": { "type": "key", "key": "LeftCtrl" },
+      "SHARE": { "type": "key", "key": "F1" },
+      "OPTIONS": { "type": "key", "key": "F2" }
+    },
+    "dpad": {
+      "UP": { "type": "key", "key": "ArrowUp" },
+      "DOWN": { "type": "key", "key": "ArrowDown" },
+      "LEFT": { "type": "key", "key": "ArrowLeft" },
+      "RIGHT": { "type": "key", "key": "ArrowRight" }
+    }
+  }
+}

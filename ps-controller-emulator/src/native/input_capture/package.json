@@ -1,0 +1,10 @@
+{
+  "name": "input_capture",
+  "version": "1.0.0",
+  "description": "Native module for raw input capture.",
+  "main": "build/Release/input_capture.node",
+  "gypfile": true,
+  "devDependencies": {
+    "node-addon-api": "^8.5.0"
+  }
+}
